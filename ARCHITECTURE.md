@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the technical design of Aegis Containment at a systems level. No implementation code is included.
+This document describes the intended technical design of Aegis Containment at a systems level. The initial implementation is narrower; see [IMPLEMENTATION.md](IMPLEMENTATION.md) for its actual guarantees and limitations.
 
 ## System Component Diagram
 

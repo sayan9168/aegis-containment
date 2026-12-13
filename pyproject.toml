@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-containment"
+version = "0.1.0"
+description = "Checkpoint, audit and cooperative interruption primitives for agent runtimes"
+requires-python = ">=3.10"
+
+[project.scripts]
+aegis = "aegis.cli:main"
+
+[tool.setuptools]
+packages = ["aegis"]
