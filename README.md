@@ -82,7 +82,7 @@ It must not be used to develop, test, or deploy systems intended to evade legiti
 
 ## Status
 
-This repository currently contains planning and architecture documentation only. Implementation begins in Phase 0 (see [ROADMAP.md](ROADMAP.md)).
+The repository now includes an initial Phase 0 implementation: SQLite-backed full checkpoints, an externally anchorable hash-chained audit log, cooperative soft-kill requests, resource-threshold policy decisions, and consistent online database backups. See [IMPLEMENTATION.md](IMPLEMENTATION.md) for usage and important limitations. This is not a sandbox or a production-ready containment system; later roadmap phases and independent security review remain outstanding.
 
 ## License
 
